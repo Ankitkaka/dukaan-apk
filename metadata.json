@@ -1,0 +1,6 @@
+{
+  "name": "Dukaan Manager",
+  "description": "Comprehensive store management system for Shri Ji Poshak Bhandar featuring POS quick billing, poshak & apparel inventory management, customer Khata ledger, daily cash drawer (galla), expenses, and sales profit analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
